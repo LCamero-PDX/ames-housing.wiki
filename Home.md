@@ -1,7 +1,8 @@
 This project is multivariate regression assignment from my Master's program at Northwestern University. 
 
 **Introduction:**
-In this report, our objective is to provide approximations of values for the typical home in Ames, Iowa. We used a data set from the Ames Assessor’s Office for individual resident properties sold in Ames, Iowa from 2006 to 2010. We are beginning to build regression models to estimate the home sale price.
+
+``In this report, our objective is to provide approximations of values for the typical home in Ames, Iowa. We used a data set from the Ames Assessor’s Office for individual resident properties sold in Ames, Iowa from 2006 to 2010. We are beginning to build regression models to estimate the home sale price.
 First, we defined the sample population by using drop conditions to limit our sample population to the observations that best serve our purpose. We then created a waterfall to exclude these drop conditions and defined our sample population.
 Next, we completed simple linear regression models after observing our variables in an exploratory data analysis (EDA) and selected two variables that we believe will be good predictors of sale price using descriptive statistics. We fit two simple linear regression models and assessed their goodness of fit.
 After analyzing and selecting our two predictor variables, we combined our two simple linear regression models into a multiple regression model and assessed the goodness of fit of this output. We, furthermore, examined the goodness of fit of our model by neighborhood to evaluate which neighborhood the model would perform best in.
